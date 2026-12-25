@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+computer-watch
+test_telemetry
+*.o
+*.d
+*.out
+
+# Screenshots / temporary verification files
+screenshots/
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
