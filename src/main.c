@@ -55,6 +55,7 @@ int main(int argc, char **argv) {
         }
     }
 
+    g_set_prgname("computer-watch");
     gtk_init(&argc, &argv);
     cw_theme_apply();
 

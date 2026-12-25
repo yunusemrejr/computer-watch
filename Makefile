@@ -19,7 +19,7 @@ OBJS := $(patsubst src/%.c,$(BUILD)/%.o,$(SRCS))
 TEST_TARGET := $(BUILD)/test_telemetry
 TEST_SRCS   := tests/test_telemetry.c src/telemetry.c src/telemetry_hw.c src/telemetry_net.c
 
-.PHONY: all clean test run
+.PHONY: all clean test run install-desktop
 
 all: $(TARGET)
 
@@ -40,6 +40,15 @@ $(TEST_TARGET): $(TEST_SRCS) src/telemetry.h | $(BUILD)
 
 run: $(TARGET)
 	./$(TARGET)
+
+install-desktop: $(TARGET)
+	chmod +x run.sh
+	mkdir -p "$(HOME)/.local/share/applications" "$(HOME)/.local/share/icons/hicolor/scalable/apps"
+	cp assets/computer-watch.svg "$(HOME)/.local/share/icons/hicolor/scalable/apps/computer-watch.svg"
+	sed "s|^Exec=.*|Exec=\"$(CURDIR)/run.sh\"|" computer-watch.desktop > "$(HOME)/.local/share/applications/computer-watch.desktop"
+	chmod +x "$(HOME)/.local/share/applications/computer-watch.desktop"
+	-update-desktop-database "$(HOME)/.local/share/applications" 2>/dev/null || true
+	-gtk-update-icon-cache -f -t "$(HOME)/.local/share/icons/hicolor" 2>/dev/null || true
 
 clean:
 	rm -rf $(BUILD) $(TARGET)

@@ -423,6 +423,7 @@ cw_app_t *cw_app_create(void) {
 
     app->window = gtk_window_new(GTK_WINDOW_TOPLEVEL);
     gtk_window_set_title(GTK_WINDOW(app->window), "Computer Watch — Live Linux System Monitor");
+    gtk_window_set_icon_name(GTK_WINDOW(app->window), "computer-watch");
     gtk_window_set_default_size(GTK_WINDOW(app->window), 1160, 760);
     gtk_style_context_add_class(gtk_widget_get_style_context(app->window), "cw-window");
     g_signal_connect(app->window, "destroy", G_CALLBACK(gtk_main_quit), NULL);
@@ -482,7 +483,7 @@ cw_app_t *cw_app_create(void) {
     GtkWidget *footer = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 10);
     gtk_style_context_add_class(gtk_widget_get_style_context(footer), "cw-footer");
 
-    GtkWidget *credit = gtk_label_new("a personal project by yunusemrevurgun.com, a part of his Penguin Apps collection");
+    GtkWidget *credit = gtk_label_new("Computer Watch is a project by yunusemrevurgun.com, part of his Penguin Apps collection");
     gtk_widget_set_halign(credit, GTK_ALIGN_START);
     gtk_style_context_add_class(gtk_widget_get_style_context(credit), "cw-footer-credit");
     gtk_box_pack_start(GTK_BOX(footer), credit, TRUE, TRUE, 0);

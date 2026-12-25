@@ -2,7 +2,7 @@
 
 A local, Linux-native, read-only system monitoring application written in pure C (GTK+ 3 & Cairo) with a minimalist early-2000s desktop utility aesthetic.
 
-> *a personal project by yunusemrevurgun.com, a part of his Penguin Apps collection*
+> *Computer Watch is a project by yunusemrevurgun.com, part of his Penguin Apps collection*
 
 ## Highlights
 
@@ -24,8 +24,14 @@ A local, Linux-native, read-only system monitoring application written in pure C
 Requires `gcc`, `make`, and `libgtk-3-dev` (`pkg-config --cflags --libs gtk+-3.0`).
 
 ```bash
+./run.sh
+```
+
+Or build and install the native desktop launcher entry (`~/.local/share/applications/computer-watch.desktop`):
+
+```bash
 make
-./computer-watch
+make install-desktop
 ```
 
 Run unit & live-collector tests:

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Computer Watch
+GenericName=System Monitor
+Comment=Linux-native read-only live computer monitor (Penguin Apps collection)
+Exec=computer-watch
+Icon=computer-watch
+Terminal=false
+Categories=System;Monitor;
+Keywords=system;monitor;cpu;ram;gpu;network;battery;hardware;telemetry;
+StartupWMClass=computer-watch

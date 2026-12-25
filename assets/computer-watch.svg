@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Classic early-2000s beveled desktop monitor casing -->
+  <rect x="4" y="6" width="56" height="42" rx="3" fill="#DCD9CF" stroke="#757268" stroke-width="2"/>
+  <path d="M5 47 V7 H59" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Cobalt top title strip -->
+  <rect x="8" y="10" width="48" height="6" fill="#1D4E78"/>
+  <rect x="49" y="11.5" width="5" height="3" fill="#EAE8E1"/>
+  <!-- Recessed dark phosphor oscilloscope screen -->
+  <rect x="8" y="17" width="48" height="27" fill="#0D1716" stroke="#8D8A80" stroke-width="1.5"/>
+  <!-- Gridlines -->
+  <g stroke="#1C3835" stroke-width="0.8">
+    <line x1="8" y1="24" x2="56" y2="24"/>
+    <line x1="8" y1="31" x2="56" y2="31"/>
+    <line x1="8" y1="38" x2="56" y2="38"/>
+    <line x1="20" y1="17" x2="20" y2="44"/>
+    <line x1="32" y1="17" x2="32" y2="44"/>
+    <line x1="44" y1="17" x2="44" y2="44"/>
+  </g>
+  <!-- Live emerald pulse trace -->
+  <polyline points="9,36 16,35 21,31 26,34 31,22 36,33 41,27 47,29 55,21"
+            fill="none" stroke="#2EE68A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Monitor stand -->
+  <rect x="24" y="48" width="16" height="5" fill="#B8B5AB" stroke="#757268" stroke-width="1.5"/>
+  <rect x="16" y="53" width="32" height="5" rx="1.5" fill="#DCD9CF" stroke="#757268" stroke-width="1.5"/>
+</svg>
